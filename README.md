@@ -7,7 +7,7 @@
 I build Android ROMs, custom recoveries and kernel tweaks for MediaTek devices —
 and occasionally break (then fix) my Arch Linux setup.
 
-[![followers](https://img.shields.io/github/followers/Muchyutaka?style=flat-square&label=followers&color=38bdf8)](https://github.com/Muchyutaka/followers)
+[![followers](https://img.shields.io/github/followers/Muchyutaka?style=flat-square&label=followers&color=38bdf8)](https://github.com/Muchyutaka?tab=followers)
 [![repos](https://img.shields.io/github/repos/Muchyutaka?style=flat-square&label=public%20repos&color=a78bfa)](https://github.com/Muchyutaka?tab=repositories)
 
 </div>
@@ -29,8 +29,8 @@ and occasionally break (then fix) my Arch Linux setup.
 | [Recovery Tree — Tecno Megapad 11 (T1101)](https://github.com/Muchyutaka/Recovery-Tree-T1101-Tecno-Megapad-11) | OrangeFox recovery tree for the T1101 |
 | [android_device_tecno_T1101](https://github.com/Muchyutaka/android_device_tecno_T1101) | Android device tree for the MegaPad 11 (MT8781) |
 | [GKI_KernelSU_SUSFS](https://github.com/Muchyutaka/GKI_KernelSU_SUSFS) | GKI 5.10+ kernels with KernelSU and SUSFS |
-| [HelioTune](https://github.com/Muchyutaka/HelioTune) | CPU / GPU / RAM / ZRAM / touch tweaks for Helio |
-| [AlightonTab](https://github.com/Muchyutaka/AlightonTab) | LSPosed module adding tablet support to Alight Motion |
+| [OrangeFox Recovery Builder](https://github.com/Muchyutaka/OrangeFox-Recovery-Builder-2024) | Stable OrangeFox recovery builder |
+| [edk2-mtk](https://github.com/Muchyutaka/edk2-mtk) | EDK2 for MediaTek SoCs |
 | [arch-labwc-noctalia](https://github.com/Muchyutaka/arch-labwc-noctalia) | My Arch Linux labwc + Noctalia desktop setup |
 
 ## 🧰 Toolbox
