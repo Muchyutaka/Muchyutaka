@@ -44,14 +44,15 @@ and occasionally break (then fix) my Arch Linux setup.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## 📊 Stats
+## 📊 At a glance
 
-<div align="center">
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Muchyutaka&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&title_color=a78bfa&icon_color=38bdf8&text_color=c9d1d9)](https://github.com/anuraghazra/github-readme-stats)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muchyutaka&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa&text_color=c9d1d9)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Muchyutaka?style=for-the-badge&logo=github&label=followers&color=38bdf8" alt="followers" />
+  <img src="https://img.shields.io/github/repos/Muchyutaka?style=for-the-badge&label=repos&color=a78bfa" alt="repos" />
+  <img src="https://img.shields.io/github/stars/Muchyutaka?style=for-the-badge&label=stars&color=f5c158" alt="stars" />
+  <img src="https://img.shields.io/github/forks/Muchyutaka?style=for-the-badge&label=forks&color=34d399" alt="forks" />
+  <img src="https://img.shields.io/github/languages/top/Muchyutaka?style=for-the-badge&color=818cf8" alt="top language" />
+</p>
 
 ## 📫 Find me
 
