@@ -4,7 +4,7 @@
 
 ### Muchyutaka
 
-I make stuff for fun. that's probably it.
+I make stuff for fun that's probably it idk
 
 <a href="https://github.com/Muchyutaka?tab=followers"><img src="https://img.shields.io/github/followers/Muchyutaka?style=flat-square&label=followers&color=555555" alt="followers"></a>
 <a href="https://github.com/Muchyutaka?tab=repositories"><img src="https://img.shields.io/github/stars/Muchyutaka?style=flat-square&label=stars&color=555555" alt="stars"></a>
@@ -31,4 +31,4 @@ I make stuff for fun. that's probably it.
 
 ---
 
-If you need to reach me, open an issue on whichever repo it concerns or contact me on telegram "myutaka"
+If you need to reach me, open an issue on whichever repo it concerns or contact me on tg "myutaka"
