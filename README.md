@@ -4,7 +4,7 @@
 
 ### Muchyutaka
 
-I make stuff for fun. A lot of it ends up being Android on MediaTek hardware.
+I make stuff for fun. that's probably it.
 
 <a href="https://github.com/Muchyutaka?tab=followers"><img src="https://img.shields.io/github/followers/Muchyutaka?style=flat-square&label=followers&color=555555" alt="followers"></a>
 <a href="https://github.com/Muchyutaka?tab=repositories"><img src="https://img.shields.io/github/stars/Muchyutaka?style=flat-square&label=stars&color=555555" alt="stars"></a>
@@ -13,9 +13,9 @@ I make stuff for fun. A lot of it ends up being Android on MediaTek hardware.
 
 ## About
 
-- Device trees and ROM work, with a lot of attention on the Tecno MegaPad 11
+- Device trees and ROM work
 - Custom recoveries, mainly OrangeFox
-- GKI kernels with KernelSU and SUSFS
+- Custom kernels with KernelSU,SUSFS and more
 - Magisk and LSPosed modules, when something needs changing
 - On the desktop: Arch Linux with labwc and Noctalia
 
@@ -31,4 +31,4 @@ I make stuff for fun. A lot of it ends up being Android on MediaTek hardware.
 
 ---
 
-If you need to reach me, open an issue on whichever repo it concerns.
+If you need to reach me, open an issue on whichever repo it concerns or contact me on telegram "myutaka"
